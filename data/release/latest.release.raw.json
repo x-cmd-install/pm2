@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Unitech/pm2/releases/466571013",
-  "assets_url": "https://api.github.com/repos/Unitech/pm2/releases/466571013/assets",
-  "upload_url": "https://uploads.github.com/repos/Unitech/pm2/releases/466571013/assets{?name,label}",
-  "html_url": "https://github.com/Unitech/pm2/releases/tag/v7.1.3",
-  "id": 466571013,
+  "url": "https://api.github.com/repos/Unitech/pm2/releases/468888161",
+  "assets_url": "https://api.github.com/repos/Unitech/pm2/releases/468888161/assets",
+  "upload_url": "https://uploads.github.com/repos/Unitech/pm2/releases/468888161/assets{?name,label}",
+  "html_url": "https://github.com/Unitech/pm2/releases/tag/v7.1.4",
+  "id": 468888161,
   "author": {
     "login": "Unitech",
     "id": 757747,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAJtxSs4bz08F",
-  "tag_name": "v7.1.3",
+  "node_id": "RE_kwDOAJtxSs4b8qph",
+  "tag_name": "v7.1.4",
   "target_commitish": "master",
-  "name": "7.1.3",
+  "name": "7.1.4",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-02T16:06:20Z",
-  "updated_at": "2026-12-02T16:12:13Z",
-  "published_at": "2026-12-02T16:12:13Z",
+  "created_at": "2026-12-04T08:16:34Z",
+  "updated_at": "2026-12-04T08:43:03Z",
+  "published_at": "2026-12-04T08:43:03Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/Unitech/pm2/tarball/v7.1.3",
-  "zipball_url": "https://api.github.com/repos/Unitech/pm2/zipball/v7.1.3",
-  "body": "## 7.1.3\n\n### Bug Fixes\n\n- `cli-tableau` is now vendored in `modules/cli-tableau` with a prototype pollution fix (keymetrics/cli-tableau#13), dropping `chalk` and its 5 dependencies\n- Cluster mode: apps started or reloaded together no longer give their workers each other's `node_args` (regression in 7.1.0) #6182\n- A stop, restart or reload of a `wait_ready` app still booting no longer starts it twice, and a stopped app with a restart delay no longer stays `waiting restart` #6178\n- TAR modules: folder names, versions and archive module names no longer reach a shell or a path outside `PM2_HOME/modules` on `pm2 package`, `publish`, `install` and `uninstall` (GHSA-wg6h-79r6-hmj7, GHSA-47x5-53jc-g6m5)\n- `pm2.flush(cb)` without a process name now flushes all logs; TypeScript types fixed (`disconnect`, `restart`, `sendDataToProcessId`, `waiting restart` status)\n\n"
+  "tarball_url": "https://api.github.com/repos/Unitech/pm2/tarball/v7.1.4",
+  "zipball_url": "https://api.github.com/repos/Unitech/pm2/zipball/v7.1.4",
+  "body": "## 7.1.4\n\n### Bug Fixes\n\n- `ws` 8.23.1 (GHSA-37g9-w4hg-h9qr) #6187\n\n"
 }
