@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 43,343 · **Forks**: 2,735 · **Open issues**: 5,158 · **Contributors**: 288
+- **Stars**: 43,341 · **Forks**: 2,734 · **Open issues**: 5,158 · **Contributors**: 288
 
 ## Totals (cumulative)
 
@@ -57,21 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 0 | 6 | 2 | 1 | 7 |
-| last60d | 2026-10-06 | 5 | 0 | 10 | 8 | 1 | 39 |
-| 90d | 2026-09-06 | 5 | 1 | 19 | 9 | 2 | 40 |
-| last180d | 2026-06-08 | 8 | 1 | 32 | 18 | 8 | 72 |
-| 360d | 2025-12-10 | 10 | 1 | 40 | 32 | 21 | 130 |
-| last720d | 2024-12-15 | 20 | 8 | 56 | 72 | 84 | 216 |
-
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/pm2). **4** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `7.1.4` | ✅ latest |
-| Nix unstable | `6.0.14` | ⚠️ outdated |
+| 30d | 2026-11-06 | 2 | 0 | 6 | 2 | 1 | 0 |
+| last60d | 2026-10-07 | 5 | 0 | 9 | 8 | 1 | 0 |
+| 90d | 2026-09-07 | 5 | 1 | 18 | 9 | 2 | 0 |
+| last180d | 2026-06-09 | 8 | 1 | 32 | 18 | 8 | 0 |
+| 360d | 2025-12-11 | 10 | 1 | 40 | 32 | 21 | 0 |
+| last720d | 2024-12-16 | 20 | 8 | 56 | 72 | 84 | 216 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for pm2 lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:09:12Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:47:36Z._
