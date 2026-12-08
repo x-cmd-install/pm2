@@ -40,5 +40,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/Unitech/pm2/tarball/v7.1.4",
   "zipball_url": "https://api.github.com/repos/Unitech/pm2/zipball/v7.1.4",
-  "body": "## 7.1.4\n\n### Bug Fixes\n\n- `ws` 8.23.1 (GHSA-37g9-w4hg-h9qr) #6187\n\n"
+  "body": "## 7.1.4\n\n### Bug Fixes\n\n- `ws` 8.23.1 (GHSA-37g9-w4hg-h9qr) #6187\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/Unitech/pm2/releases/468888161/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 1
+  }
 }
