@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 43,344 · **Forks**: 2,736 · **Open issues**: 5,160 · **Contributors**: 288
+- **Stars**: 43,341 · **Forks**: 2,737 · **Open issues**: 5,160 · **Contributors**: 288
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 0 | 12 | 1 | 2 | 3 |
-| last60d | 2026-10-22 | 4 | 0 | 13 | 6 | 3 | 16 |
-| 90d | 2026-09-22 | 5 | 0 | 20 | 8 | 3 | 39 |
-| last180d | 2026-06-24 | 8 | 1 | 37 | 17 | 9 | 69 |
-| 360d | 2025-12-26 | 10 | 1 | 46 | 31 | 23 | 130 |
-| last720d | 2024-12-31 | 20 | 8 | 61 | 69 | 81 | 216 |
+| 30d | 2026-11-22 | 2 | 0 | 13 | 1 | 2 | 3 |
+| last60d | 2026-10-23 | 4 | 0 | 14 | 5 | 3 | 16 |
+| 90d | 2026-09-23 | 5 | 0 | 20 | 8 | 3 | 39 |
+| last180d | 2026-06-25 | 8 | 1 | 37 | 17 | 9 | 69 |
+| 360d | 2025-12-27 | 10 | 1 | 46 | 31 | 23 | 130 |
+| last720d | 2025-01-01 | 20 | 8 | 61 | 69 | 81 | 216 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pm2 lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:45:37Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:22:48Z._
