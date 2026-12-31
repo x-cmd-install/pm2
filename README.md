@@ -26,13 +26,13 @@ Total: **68,507** lines of code across **853** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.4 / 10**
+Overall score: **5.5 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **SAST** (0/10) — no SAST tool detected
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 43,350 · **Forks**: 2,741 · **Open issues**: 5,162 · **Contributors**: 286
+- **Stars**: 43,345 · **Forks**: 2,741 · **Open issues**: 5,162 · **Contributors**: 286
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 559 · **Open PRs**: 110 · **Closed issues**: 4172 · **Open issues**: 990 · **Commits**: 5298
+- **Releases**: 144 · **Merged PRs**: 559 · **Open PRs**: 112 · **Closed issues**: 4172 · **Open issues**: 990 · **Commits**: 5298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 0 | 17 | 1 | 4 | 2 |
-| last60d | 2026-10-31 | 3 | 0 | 19 | 2 | 5 | 7 |
-| 90d | 2026-10-01 | 5 | 0 | 22 | 8 | 5 | 39 |
-| last180d | 2026-07-03 | 6 | 1 | 42 | 16 | 10 | 63 |
-| 360d | 2026-01-04 | 10 | 1 | 51 | 31 | 24 | 130 |
-| last720d | 2025-01-09 | 20 | 8 | 66 | 69 | 83 | 215 |
+| 30d | 2026-12-01 | 2 | 0 | 18 | 1 | 4 | 2 |
+| last60d | 2026-11-01 | 3 | 0 | 21 | 2 | 5 | 7 |
+| 90d | 2026-10-02 | 5 | 0 | 24 | 8 | 5 | 39 |
+| last180d | 2026-07-04 | 6 | 1 | 44 | 16 | 10 | 63 |
+| 360d | 2026-01-05 | 10 | 1 | 53 | 31 | 24 | 130 |
+| last720d | 2025-01-10 | 20 | 8 | 68 | 69 | 83 | 215 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pm2 lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:38:38Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:43:19Z._
