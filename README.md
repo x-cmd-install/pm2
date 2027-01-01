@@ -47,22 +47,31 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 43,345 · **Forks**: 2,741 · **Open issues**: 5,162 · **Contributors**: 286
+- **Stars**: 43,348 · **Forks**: 2,742 · **Open issues**: 5,162 · **Contributors**: 286
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 559 · **Open PRs**: 112 · **Closed issues**: 4172 · **Open issues**: 990 · **Commits**: 5298
+- **Releases**: 144 · **Merged PRs**: 559 · **Open PRs**: 113 · **Closed issues**: 4172 · **Open issues**: 990 · **Commits**: 5298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 0 | 18 | 1 | 4 | 2 |
-| last60d | 2026-11-01 | 3 | 0 | 21 | 2 | 5 | 7 |
-| 90d | 2026-10-02 | 5 | 0 | 24 | 8 | 5 | 39 |
-| last180d | 2026-07-04 | 6 | 1 | 44 | 16 | 10 | 63 |
-| 360d | 2026-01-05 | 10 | 1 | 53 | 31 | 24 | 130 |
-| last720d | 2025-01-10 | 20 | 8 | 68 | 69 | 83 | 215 |
+| 30d | 2026-12-02 | 2 | 0 | 19 | 0 | 4 | 2 |
+| last60d | 2026-11-02 | 3 | 0 | 22 | 2 | 5 | 7 |
+| 90d | 2026-10-03 | 5 | 0 | 25 | 8 | 5 | 39 |
+| last180d | 2026-07-05 | 6 | 1 | 45 | 16 | 10 | 63 |
+| 360d | 2026-01-06 | 10 | 1 | 54 | 30 | 24 | 130 |
+| last720d | 2025-01-11 | 20 | 8 | 69 | 69 | 83 | 215 |
+
+## Distribution status
+
+Reported by **15** distros on [repology.org](https://repology.org/project/pm2). **7** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `7.1.4` | ✅ latest |
+| Nix unstable | `6.0.14` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for pm2 lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:43:19Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:04:30Z._
