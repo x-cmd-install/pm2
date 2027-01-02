@@ -7,7 +7,7 @@ about:
   latestVersion: "v7.1.4"
   latestRelease: "v7.1.4"
   latestPrerelease: "4.0.0-rc1"
-  collectedAt: 2027-01-01T08:04:21Z
+  collectedAt: 2027-01-02T07:27:32Z
 timeline:
   created: 2013-05-21
   lastCommit: 2026-12-04
@@ -34,15 +34,15 @@ language:
 totalBytes: 2272872
 recent:
   last30d:
-    since: 2026-12-02
-    release: 2
+    since: 2026-12-03
+    release: 1
     mergedPR: 0
-    openPR: 19
+    openPR: 18
     closedIssue: 0
     openIssue: 4
     commit: 2
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 3
     mergedPR: 0
     openPR: 22
@@ -50,15 +50,15 @@ recent:
     openIssue: 5
     commit: 7
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 5
     mergedPR: 0
-    openPR: 25
+    openPR: 24
     closedIssue: 8
     openIssue: 5
     commit: 39
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
     mergedPR: 1
     openPR: 45
@@ -66,7 +66,7 @@ recent:
     openIssue: 10
     commit: 63
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 10
     mergedPR: 1
     openPR: 54
@@ -74,7 +74,7 @@ recent:
     openIssue: 24
     commit: 130
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 20
     mergedPR: 8
     openPR: 69
@@ -84,13 +84,13 @@ recent:
 total:
   release: 144
   mergedPR: 559
-  openPR: 113
+  openPR: 112
   closedIssue: 4172
   openIssue: 990
   commit: 5298
 ---
 path: /home/runner/.x-repo/github.com/Unitech/pm2
-collectedAt: 2027-01-01T08:04:23Z
+collectedAt: 2027-01-02T07:27:35Z
 loc:
   JavaScript:
     code: 59011
